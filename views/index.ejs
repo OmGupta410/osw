@@ -1,0 +1,14 @@
+<h1>
+    Welcome to the Shopping Page
+</h1>
+
+<a href="/add">Add new </a><br>
+
+<% products.forEach(p => { %>
+   <div>
+    <img src="/shopping/uploads/<%=p.photo %>" alt="">
+    Name : <%= p.name%>
+    Price : <%= p.price%>
+    <a href="/delete/<%=p._id %>">Delete</a>
+   </div> 
+<% });%>
